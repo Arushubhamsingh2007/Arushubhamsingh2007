@@ -1,17 +1,25 @@
 <!-- PROFILE BANNER -->
 
-\<!-- NEURAL NETWORK AI BANNER -->
+<!-- NEURAL NETWORK AI BANNER -->
 
-\<p align="center">   \<img     src="./assets/neural-network-banner.png"     width="100%"     alt="AI Neural Network Banner"   /> \</p>
+<p align="center">
+  <img
+    src="./assets/neural-network-banner.png"
+    width="100%"
+    alt="AI Neural Network Banner"
+  />
+</p>
 
-\<h1 align="center">Aru Shubham Singh\</h1>
+<h1 align="center">Aru Shubham Singh</h1>
 
-\<h3 align="center">   Aspiring AI Engineer | Machine Learning Engineer \</h3>
+<h3 align="center">
+  Aspiring AI Engineer | Machine Learning Engineer
+</h3>
 
-\<p align="center">
-&#x20; Building Intelligent Solutions with Artificial Intelligence,
-&#x20; Machine Learning and Generative AI.
-\</p>
+<p align="center">
+  Building Intelligent Solutions with Artificial Intelligence,
+  Machine Learning and Generative AI.
+</p>
 
 
 # 💫 About Me:
