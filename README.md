@@ -1,10 +1,10 @@
-<!-- ANIMATED NEURAL NETWORK AI BANNER -->
+<!-- ANIMATED AI BANNER -->
 
 <p align="center">
   <img
-    src="./assets/neural-network-banner.gif"
+    src="https://raw.githubusercontent.com/Arushubhamsingh2007/Arushubhamsingh2007/main/assets/neural-network-banner.gif"
     width="100%"
-    alt="Animated AI Neural Network Banner"
+    alt="Animated Neural Network AI Banner"
   />
 </p>
 
@@ -15,10 +15,9 @@
 </h3>
 
 <p align="center">
-  Building Intelligent Solutions with Artificial Intelligence,
-  Machine Learning and Generative AI.
+  Building Intelligent Solutions with AI, Machine Learning
+  and Generative AI.
 </p>
-
 
 # 💫 About Me:
 👋 Hi, I'm Aru Shubham Singh, a Computer Science Engineering student and aspiring AI/ML Engineer passionate about building intelligent solutions.<br><br>🔭 I’m currently working on AI/ML and Generative AI projects.<br>👯 I’m looking to collaborate on Machine Learning and AI-based projects.<br>🤝 I’m looking for help with Deep Learning, LLMs, and advanced AI concepts.<br>🌱 I’m currently learning Deep Learning, Generative AI, and React.js.<br>💬 Ask me about Python, Machine Learning, Data Science, and Problem Solving.<br>⚡ Fun fact: I love turning real-world problems into intelligent solutions using AI.
