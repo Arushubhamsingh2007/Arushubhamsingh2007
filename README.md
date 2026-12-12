@@ -1,22 +1,21 @@
 <!-- ANIMATED AI BANNER -->
 
+<!-- FUTURISTIC ANIMATED AI BANNER -->
+
 <p align="center">
   <img
-    src="https://raw.githubusercontent.com/Arushubhamsingh2007/Arushubhamsingh2007/main/assets/neural-network-banner.gif"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,30:0F172A,60:075985,100:06B6D4&height=240&section=header&text=ARU%20SHUBHAM%20SINGH&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=ARTIFICIAL%20INTELLIGENCE%20%7C%20MACHINE%20LEARNING%20%7C%20GENERATIVE%20AI&descSize=13&descAlignY=58&animation=twinkling"
     width="100%"
-    alt="Animated Neural Network AI Banner"
+    alt="Animated AI Banner"
   />
 </p>
-
-<h1 align="center">Aru Shubham Singh</h1>
 
 <h3 align="center">
   Aspiring AI Engineer | Machine Learning Engineer
 </h3>
 
 <p align="center">
-  Building Intelligent Solutions with AI, Machine Learning
-  and Generative AI.
+  Building intelligent solutions with AI, Machine Learning and Generative AI.
 </p>
 
 # 💫 About Me:
