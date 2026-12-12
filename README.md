@@ -1,14 +1,18 @@
 <!-- PROFILE BANNER -->
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:38BDF8&height=200&section=header&text=Aru%20Shubham%20Singh&fontSize=40&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35" width="100%"/>
-</p>
+\<!-- NEURAL NETWORK AI BANNER -->
 
-<h3 align="center">Aspiring AI Engineer | Machine Learning Engineer</h3>
+\<p align="center">   \<img     src="./assets/neural-network-banner.png"     width="100%"     alt="AI Neural Network Banner"   /> \</p>
 
-<p align="center">
-  Building intelligent solutions with AI, Machine Learning and Generative AI.
-</p>
+\<h1 align="center">Aru Shubham Singh\</h1>
+
+\<h3 align="center">   Aspiring AI Engineer | Machine Learning Engineer \</h3>
+
+\<p align="center">
+&#x20; Building Intelligent Solutions with Artificial Intelligence,
+&#x20; Machine Learning and Generative AI.
+\</p>
+
 
 # 💫 About Me:
 👋 Hi, I'm Aru Shubham Singh, a Computer Science Engineering student and aspiring AI/ML Engineer passionate about building intelligent solutions.<br><br>🔭 I’m currently working on AI/ML and Generative AI projects.<br>👯 I’m looking to collaborate on Machine Learning and AI-based projects.<br>🤝 I’m looking for help with Deep Learning, LLMs, and advanced AI concepts.<br>🌱 I’m currently learning Deep Learning, Generative AI, and React.js.<br>💬 Ask me about Python, Machine Learning, Data Science, and Problem Solving.<br>⚡ Fun fact: I love turning real-world problems into intelligent solutions using AI.
