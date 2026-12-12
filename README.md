@@ -1,12 +1,10 @@
-<!-- PROFILE BANNER -->
-
-<!-- NEURAL NETWORK AI BANNER -->
+<!-- ANIMATED NEURAL NETWORK AI BANNER -->
 
 <p align="center">
   <img
-    src="./assets/neural-network-banner.png"
+    src="./assets/neural-network-banner.gif"
     width="100%"
-    alt="AI Neural Network Banner"
+    alt="Animated AI Neural Network Banner"
   />
 </p>
 
