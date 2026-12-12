@@ -52,12 +52,12 @@
 ![](https://github-contributor-stats.vercel.app/api?username=Arushubhamsingh2007&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
-[![](https://komarev.com/ghpvc/?username=Arushubhamsingh2007&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- PROFILE VIEWS COUNTER -->
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Arushubhamsingh2007&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge" alt="Profile Views"/>
+  <img src="https://komarev.com/ghpvc/?username=Arushubhamsingh2007&label=PROFILE+VIEWS&color=06B6D4&style=for-the-badge" alt="Profile Views"/>
 </p>
+
+
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
